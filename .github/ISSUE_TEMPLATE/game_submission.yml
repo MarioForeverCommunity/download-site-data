@@ -13,9 +13,9 @@ body:
       label: "提交至哪个列表 / Target list"
       description: "请选择该作品应收录的列表 / Choose which list this submission belongs to."
       options:
-        - "Mario Forever (public/data/list-mf.yaml)"
-        - "Super Mario Worker Project (public/data/list-mw.yaml)"
-        - "Mario Worker Remake (public/data/list-mwr-db.yaml / list-mwr-other.yaml)"
+        - "Mario Forever (data/list-mf.yaml)"
+        - "Super Mario Worker Project (data/list-mw.yaml)"
+        - "Mario Worker Remake (data/list-mwr-db.yaml / list-mwr-other.yaml)"
     validations:
       required: true
   - type: input

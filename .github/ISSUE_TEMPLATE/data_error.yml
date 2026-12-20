@@ -12,9 +12,9 @@ body:
     attributes:
       label: "涉及的列表 / Target list"
       options:
-        - "Mario Forever (public/data/list-mf.yaml)"
-        - "Super Mario Worker Project (public/data/list-mw.yaml)"
-        - "Mario Worker Remake (public/data/list-mwr-db.yaml / list-mwr-other.yaml)"
+        - "Mario Forever (data/list-mf.yaml)"
+        - "Super Mario Worker Project (data/list-mw.yaml)"
+        - "Mario Worker Remake (data/list-mwr-db.yaml / list-mwr-other.yaml)"
     validations:
       required: true
   - type: input

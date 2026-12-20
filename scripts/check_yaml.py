@@ -86,7 +86,7 @@ class MFListTest(TestCase):
         load_mf_schema()
         self.assertTrue(os.path.isdir(ROOT))
         try:
-            mf_list_path = os.path.join(ROOT, 'public', 'data', 'list-mf.yaml')
+            mf_list_path = os.path.join(ROOT, 'data', 'list-mf.yaml')
             mf_list_file = open(mf_list_path, 'r', encoding="utf-8")
         except Exception:
             self.fail(msg='Cannot open the list-mf.yaml file.')
@@ -106,7 +106,7 @@ class MWListTest(TestCase):
         load_mw_schema()
         self.assertTrue(os.path.isdir(ROOT))
         try:
-            mw_list_path = os.path.join(ROOT, 'public', 'data', 'list-mw.yaml')
+            mw_list_path = os.path.join(ROOT, 'data', 'list-mw.yaml')
             mw_list_file = open(mw_list_path, 'r', encoding="utf-8")
         except Exception:
             self.fail(msg='Cannot open the list-mf.yaml file.')
@@ -126,7 +126,7 @@ class MWRListTest(TestCase):
         load_mwr_schema()
         self.assertTrue(os.path.isdir(ROOT))
         try:
-            mwr_list_path = os.path.join(ROOT, 'public', 'data', 'list-mwr-db.yaml')
+            mwr_list_path = os.path.join(ROOT, 'data', 'list-mwr-db.yaml')
             mwr_list_file = open(mwr_list_path, 'r', encoding="utf-8")
         except Exception:
             self.fail(msg='Cannot open the list-mwr-db.yaml file.')
@@ -147,7 +147,7 @@ class MWROtherListTest(TestCase):
         load_mwr_other_schema()
         self.assertTrue(os.path.isdir(ROOT))
         try:
-            path = os.path.join(ROOT, 'public', 'data', 'list-mwr-other.yaml')
+            path = os.path.join(ROOT, 'data', 'list-mwr-other.yaml')
             f = open(path, 'r', encoding="utf-8")
         except Exception:
             self.fail(msg='Cannot open the list-mwr-other.yaml file.')
@@ -167,7 +167,7 @@ class AssetsListTest(TestCase):
         load_assets_schema()
         self.assertTrue(os.path.isdir(ROOT))
         try:
-            assets_list_path = os.path.join(ROOT, 'public', 'data', 'list-assets.yaml')
+            assets_list_path = os.path.join(ROOT, 'data', 'list-assets.yaml')
             assets_list_file = open(assets_list_path, 'r', encoding="utf-8")
         except Exception:
             self.fail(msg='Cannot open the list-assets.yaml file.')
@@ -187,7 +187,7 @@ class SoftendoListTest(TestCase):
         load_softendo_schema()
         self.assertTrue(os.path.isdir(ROOT))
         try:
-            softendo_list_path = os.path.join(ROOT, 'public', 'data', 'list-softendo.yaml')
+            softendo_list_path = os.path.join(ROOT, 'data', 'list-softendo.yaml')
             softendo_list_file = open(softendo_list_path, 'r', encoding="utf-8")
         except Exception:
             self.fail(msg='Cannot open the list-softendo.yaml file.')
