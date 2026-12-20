@@ -22,6 +22,8 @@ This repository contains the catalog data, images, and descriptions used by [dow
 
 请保持 YAML 字段与现有格式一致。涉及图片时，请把图片放在对应作品目录中，并在 PR 中说明加入或调整的资源。
 
+为保持数据仓库可安全用于跨平台构建，仓库只允许普通文件和目录。请勿提交符号链接、Git 子模块或其他特殊对象；CI 会检查 `HEAD` 中所有 Git 跟踪条目，只接受普通文件（`100644`、`100755`）和目录（`040000`），并拒绝符号链接（`120000`）、子模块（`160000`）及其他模式。
+
 ## 校验 / Validation
 
 GitHub Actions 会运行 YAML Schema 校验。也可在本地执行：
