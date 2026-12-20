@@ -13,9 +13,11 @@
 - `.github/PULL_REQUEST_TEMPLATE/data_update.yml`：数据更新 PR 模板。
 
 `image-index.json`、静态 API JSON 和压缩文件均由网站构建流程生成，不应提交到本仓库。
+
 ## 帮助我们完善目录！
 
-目录数据位于独立的公开仓库 [`MarioForeverCommunity/download-site-data`](https://github.com/MarioForeverCommunity/download-site-data)。如果存在目录中缺失的作品或版本、错误的信息，或者你想要在作品的相关视频列表中添加你的视频，请前往数据仓库反馈或提交修改：
+目录数据位于本仓库。如果存在目录中缺失的作品或版本、错误的信息，或者你想要在作品的相关视频列表中添加你的视频，请前往数据仓库反馈或提交修改：
+
 - 联系 [newlife2017](https://github.com/KHwang9883) 进行反馈；
 - 在数据仓库中创建[数据问题或作品提交工单](https://github.com/MarioForeverCommunity/download-site-data/issues/new/choose)，并描述问题。如果你拥有中文 MF 社区账号，你可以在 [反馈专贴](https://www.marioforever.net/thread-1635-1-1.html) 进行反馈；
 - 如果你拥有 GitHub 账号，你可以 [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) `download-site-data`，更新 YAML 或媒体文件并提交 [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request)。你只需要使用 GitHub 网页的 fork、编辑和 pull request 功能即可。下方的字段说明是本仓库的数据维护参考；提交时请按 PR 模板填写，并交由 CI 校验结构、字段和仓库条目类型。
