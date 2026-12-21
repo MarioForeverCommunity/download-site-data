@@ -19905,6 +19905,8 @@
   file_url:
 - game: 'Mario Forever: Project Musicale'
   game_alt:
+  tag:
+  - Story
   alias:
   - 音乐世界
   - 音符世界
