@@ -30,6 +30,37 @@ definitions:
           - gamemaker
           - flash
           - other
+  Language:
+    type: array
+    minItems: 1
+    uniqueItems: true
+    items:
+      type: string
+      # 仅收录常见作品的 ISO 639-1 短语言码，不带地区或文字后缀；中文统一写
+      # zh，不区分简繁，韩语写 ko（kr 是卡努里语）。未填写时站点按 ["en"] 处理。
+      # 站点 i18n 为下列每个代码提供六种界面名称；例如 en 对应：
+      # 英语 / English / 英語 / 英文 / Angielski / 영어。
+      enum:
+      - en
+      - pl
+      - de
+      - it
+      - fr
+      - es
+      - pt
+      - cs
+      - ru
+      - ar
+      - ro
+      - vi
+      - tr
+      - zh
+      - hu
+      - he
+      - ja
+      - ko
+    default:
+    - en
   Platform:
     oneOf:
     - type: 'null'
@@ -111,6 +142,8 @@ definitions:
           "$ref": "#/definitions/Software"
         engine:
           "$ref": "#/definitions/Engine"
+        language:
+          "$ref": "#/definitions/Language"
       required:
       - game
       - author
