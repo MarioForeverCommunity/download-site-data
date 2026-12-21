@@ -1917,6 +1917,7 @@
   - 马造派对
   tag:
   - Multiplayer
+  - Online
   - Level Editor
   - AI Generated
   author: 绿色的糖果
@@ -2319,6 +2320,7 @@
   - Mario Together
   tag:
   - Multiplayer
+  - Online
   - Level Editor
   author:
   - toggins
@@ -5608,6 +5610,7 @@
   - dpx
   tag:
   - Metroidvania
+  - Story
   author: dasasdhba
   author_alt:
   type: chinese
@@ -6639,6 +6642,7 @@
   game_alt:
   tag:
   - Multiplayer
+  - Online
   author: Heaven Team
   author_alt:
   type: international
@@ -14037,6 +14041,8 @@
   alias:
   - SMF2021
   - MF2021
+  tag:
+  - Casual
   author: s小s飞s侠s
   author_alt: xfx
   type: chinese
@@ -16810,6 +16816,7 @@
   - MFTLM
   tag:
   - Multiplayer
+  - Online
   author: Can't Sleep
   author_alt:
   type: international
