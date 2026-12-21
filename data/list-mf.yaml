@@ -2213,6 +2213,9 @@
   type: international
   engine: thunder-engine
   software: godot
+  language:
+  - en
+  - ru
   wiki_zh_url:
   wiki_en_url:
   ver:
@@ -21543,6 +21546,8 @@
   file_url:
 - game: Mario Forever Peanuts 1 - The Confused Season
   game_alt:
+  tag:
+  - Story
   alias:
   - 混乱的季节
   - TCS
@@ -21787,6 +21792,8 @@
   file_url:
 - game: 永吧十周年
   game_alt: Tieba MF 10th Anniversary
+  tag:
+  - Story
   alias:
   - 永十
   author: 疯狂滑稽工作室
@@ -24718,6 +24725,7 @@
   - YYDBZBY
   tag:
   - Joke
+  - Story
   author: 虹原翼
   author_alt: Lyh
   type: chinese
