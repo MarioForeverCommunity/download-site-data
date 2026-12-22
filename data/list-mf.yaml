@@ -124,6 +124,7 @@
   game_alt:
   tag:
   - Story
+  - Hardcore
   author: Phantom Sapphire
   author_alt:
   type: international
@@ -1889,6 +1890,7 @@
   game_alt:
   tag:
   - Story
+  - Hardcore
   author: Phantom Sapphire
   author_alt:
   type: international
@@ -19929,6 +19931,7 @@
   game_alt:
   tag:
   - Story
+  - Hardcore
   alias:
   - 音乐世界
   - 音符世界
@@ -20690,6 +20693,7 @@
   game_alt:
   tag:
   - Story
+  - Hardcore
   alias:
   - 黑洞服务器
   author: Phantom Sapphire
