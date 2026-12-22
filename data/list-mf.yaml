@@ -1,4 +1,24 @@
 ---
+- game: Smooth Mario Forever
+  game_alt:
+  tag:
+  - Demo
+  author: CasperTheMarioForeverFan
+  author_alt:
+  type: international
+  engine: mario-forever-engine-reworked
+  wiki_zh_url:
+  wiki_en_url:
+  ver: First 3 Worlds Demo
+  ver_alt:
+  date: 2026-12-22
+  source_url:
+  source_url_alt:
+  download_url: https://www.mediafire.com/file/h3i5vsgbp09rd0y/Smooth_Mario_Forever.zip/file
+  code:
+  download_url_alt:
+  file_name: Smooth Mario Forever.zip
+  file_url:
 - game: Mario Forever World QT
   game_alt:
   author: QuasarYT09
@@ -6695,6 +6715,12 @@
   author: CasperTheMarioForeverFan
   author_alt:
   type: international
+  engine: mario-forever-engine-reworked
+  language:
+  - en
+  - pl
+  - es
+  - ru
   wiki_zh_url:
   wiki_en_url:
   ver: v1.0.1
