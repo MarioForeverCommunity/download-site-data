@@ -6457,10 +6457,12 @@
   file_url:
 - game: Mario Forever - Horrible Night
   game_alt:
+  tag:
+  - Horror
   author: LuigiTron17
   author_alt:
   type: international
-  engine: world-10-engine
+  engine: rainbow-engine-mod
   wiki_zh_url:
   wiki_en_url:
   ver:
@@ -6472,7 +6474,7 @@
       download_url: https://www.mediafire.com/download/s72mz8vw071shxl/Install+MF+-+Horrible+Night+V1.0.exe
       code:
       download_url_alt:
-      file_name: Install MF - Horrible Night V1.0.exe
+      file_name: Mario Forever - Horrible Night.exe
       file_url:
   - v0.7:
       ver_alt:
@@ -7235,19 +7237,31 @@
   author: DolfyMF
   author_alt:
   type: international
-  engine: world-10-engine
+  engine: better-engine
   wiki_zh_url:
   wiki_en_url:
-  ver: v3.3
-  ver_alt:
-  date: 2024-05-14
-  source_url: https://www.youtube.com/watch?v=7822_-u_X4E
-  source_url_alt:
-  download_url: https://www.mediafire.com/file/7xfu5w6ouh3fkme/Mario+Forever+-+Tryhard+Worlds.exe/file
-  code:
-  download_url_alt:
-  file_name: TryhardWorldsInstaller.exe
-  file_url:
+  ver:
+  - v3.3 (Installer):
+      current: true
+      ver_alt:
+      date: 2024-05-14
+      source_url: https://www.youtube.com/watch?v=7822_-u_X4E
+      source_url_alt:
+      download_url: https://www.mediafire.com/file/7xfu5w6ouh3fkme/Mario+Forever+-+Tryhard+Worlds.exe/file
+      code:
+      download_url_alt:
+      file_name: TryhardWorldsInstaller.exe
+      file_url:
+  - v3.3 (Portable):
+      current: true
+      ver_alt:
+      date: 2024-05-14
+      repacker: newlife2017
+      repacker_alt:
+      source_url: https://www.youtube.com/watch?v=7822_-u_X4E
+      source_url_alt:
+      file_name: Mario Forever - Tryhard Worlds v3.3.zip
+      file_url:
 - game: UNNAMED LEVEL
   game_alt:
   tag:
@@ -8590,15 +8604,27 @@
   wiki_zh_url:
   wiki_en_url:
   ver:
-  ver_alt:
-  date: 2023-12-12
-  source_url: https://www.youtube.com/watch?v=SVU_vNQ3qcM
-  source_url_alt:
-  download_url: https://mega.nz/file/4eYmlYob#tN9RHj-1ux-1flu6fknnuuk3gUERNkDEuL7rvIA9pQI
-  code:
-  download_url_alt:
-  file_name: Mario_Forever_Tournament_-_20th_Anniversary_Edition_-_Install_Wizard_1.0.exe
-  file_url:
+  - Installer:
+      current: true
+      ver_alt:
+      date: 2023-12-12
+      source_url: https://www.youtube.com/watch?v=SVU_vNQ3qcM
+      source_url_alt:
+      download_url: https://mega.nz/file/4eYmlYob#tN9RHj-1ux-1flu6fknnuuk3gUERNkDEuL7rvIA9pQI
+      code:
+      download_url_alt:
+      file_name: Mario_Forever_Tournament_-_20th_Anniversary_Edition_-_Install_Wizard_1.0.exe
+      file_url:
+  - Portable:
+      current: true
+      ver_alt:
+      date: 2023-12-12
+      repacker: newlife2017
+      repacker_alt:
+      source_url: https://www.youtube.com/watch?v=SVU_vNQ3qcM
+      source_url_alt:
+      file_name: MARIO FOREVER - 20th ANNIVERSARY EDITION TOURNAMENT.zip
+      file_url:
 - game: Mario Forever Dreamworld Accent
   game_alt:
   author: Shadow_78
@@ -10076,15 +10102,27 @@
   wiki_zh_url:
   wiki_en_url:
   ver:
-  ver_alt:
-  date: 2023-04-28
-  source_url: https://www.youtube.com/watch?v=5QPoY-4_CwY
-  source_url_alt:
-  download_url: https://mega.nz/file/pSZiRTzD#TlNMu75ehTmI7-VG5rbAatEL5LVszIx6uGTtdrL_z-A
-  code:
-  download_url_alt:
-  file_name: MarioForever-Alphabet-Wersja-ALPHA.EXE
-  file_url:
+  - Installer:
+      current: true
+      ver_alt:
+      date: 2023-04-28
+      source_url: https://www.youtube.com/watch?v=5QPoY-4_CwY
+      source_url_alt:
+      download_url: https://mega.nz/file/pSZiRTzD#TlNMu75ehTmI7-VG5rbAatEL5LVszIx6uGTtdrL_z-A
+      code:
+      download_url_alt:
+      file_name: MarioForever-Alphabet-Wersja-ALPHA.EXE
+      file_url:
+  - Portable:
+      current: true
+      ver_alt:
+      repacker: newlife2017
+      repacker_alt:
+      date: 2023-04-28
+      source_url: https://www.youtube.com/watch?v=5QPoY-4_CwY
+      source_url_alt:
+      file_name: Mario Forever - Alphabet's Lost Levels.zip
+      file_url:
 - game: Mario Forever Ice Version
   game_alt:
   author: Alexandro Games
@@ -12419,8 +12457,8 @@
       download_url_alt: http://www.mediafire.com/download/7c90gf667fvzkz2/MF2_A_Fabulous_Space_V2.0.1.rar
       file_name: MF2 A Fabulous Space V2.0.1.rar
       file_url:
-  - v2.0:
-      ver_alt:
+  - v2.0 安装版:
+      ver_alt: v2.0 (Installer)
       date: 2016-07-01
       source_url: https://archive.marioforever.net/post/4642858186.html
       source_url_alt: https://marioforeverforum.boards.net/thread/134/mario-forever-fabulous-space-v2
@@ -12428,6 +12466,15 @@
       code:
       download_url_alt: http://www.mediafire.com/download/1z47ts6gcsn35k2/Install_MF2_-_A_Fabulous_Space_V2.0.exe
       file_name: Install MF2 - A Fabulous Space V2.0.exe
+      file_url:
+  - v2.0 免安装版:
+      ver_alt: v2.0 (Portable)
+      date: 2016-07-01
+      repacker: newlife2017
+      repacker_alt:
+      source_url: https://archive.marioforever.net/post/4642858186.html
+      source_url_alt: https://marioforeverforum.boards.net/thread/134/mario-forever-fabulous-space-v2
+      file_name: MF2 A Fabulous Space V2.0.zip
       file_url:
   - v1.2:
       ver_alt:
@@ -12448,14 +12495,23 @@
       download_url_alt:
       file_name: MF2 - A Fabulous Space_EASY.rar
       file_url:
-  - v1.0:
-      ver_alt:
+  - v1.0 安装版:
+      ver_alt: v1.0 (Installer)
       date: 2015-08-09
       source_url: https://tieba.baidu.com/p/3957439020
       source_url_alt:
       download_url: https://pan.baidu.com/s/1X-kJNOE5kTEI5x1J-WwvXQ?pwd=hvh7
       code: hvh7
       download_url_alt:
+      file_name: Install MF2 - A Fabulous Space.exe
+      file_url:
+  - v1.0 免安装版:
+      ver_alt: v1.0 (Portable)
+      date: 2015-08-09
+      repacker: newlife2017
+      repacker_alt:
+      source_url: https://tieba.baidu.com/p/3957439020
+      source_url_alt:
       file_name: Install MF2 - A Fabulous Space.exe
       file_url:
   - 8世界版:
@@ -21775,7 +21831,6 @@
       file_name: Mario Forever Remastered 2018-07-13.zip
       file_url:
   - 'Update #3':
-      current: true
       ver_alt:
       date: 2017-10-13
       source_url: https://marioforeverforum.boards.net/thread/415/mario-forever-remastered-releases
@@ -22311,8 +22366,8 @@
       download_url_alt:
       file_name: Mario Forever Remake 2.2.rar
       file_url:
-  - v2.0:
-      ver_alt:
+  - v2.0 安装版:
+      ver_alt: v2.0 (Installer)
       date: 2014-10-02
       source_url: http://tieba.baidu.com/p/3327826697
       source_url_alt:
@@ -22320,6 +22375,15 @@
       code:
       download_url_alt:
       file_name: Install Mario Forever Remake 2.0.exe
+      file_url:
+  - v2.0 免安装版:
+      ver_alt: v2.0 (Portable)
+      date: 2014-10-02
+      repacker: newlife2017
+      repacker_alt:
+      source_url: http://tieba.baidu.com/p/3327826697
+      source_url_alt:
+      file_name: Mario Forever Remake 2.0.zip
       file_url:
   - v1.7:
       ver_alt:
@@ -22524,15 +22588,27 @@
   wiki_zh_url:
   wiki_en_url:
   ver:
-  ver_alt:
-  date: 2016-12-07
-  source_url: https://marioforeverforum.boards.net/thread/313/mf-xykijuns-releases
-  source_url_alt:
-  download_url: http://www.mediafire.com/file/p82l01q3sk0ob2v/INSTALACJA%20-%20MF.RP%20%231.EXE
-  code:
-  download_url_alt:
-  file_name: INSTALACJA - MF.RP %231.EXE
-  file_url:
+  - Installer:
+      current: true
+      ver_alt:
+      date: 2016-12-07
+      source_url: https://marioforeverforum.boards.net/thread/313/mf-xykijuns-releases
+      source_url_alt:
+      download_url: http://www.mediafire.com/file/p82l01q3sk0ob2v/INSTALACJA%20-%20MF.RP%20%231.EXE
+      code:
+      download_url_alt:
+      file_name: INSTALACJA - MF.RP %231.EXE
+      file_url:
+  - Portable:
+      current: true
+      ver_alt:
+      date: 2016-12-07
+      repacker: newlife2017
+      repacker_alt:
+      source_url: https://marioforeverforum.boards.net/thread/313/mf-xykijuns-releases
+      source_url_alt:
+      file_name: MARIO FOREVER REMINISCENCE - PROJECT %231.zip
+      file_url:
 - game: 'Mario Forever Z Deuce: World R 2016'
   game_alt:
   author: R-Jizzle
@@ -23052,15 +23128,27 @@
   wiki_zh_url:
   wiki_en_url:
   ver:
-  ver_alt:
-  date: 2016-07-07
-  source_url: https://marioforeverforum.boards.net/thread/69/mario-forever
-  source_url_alt:
-  download_url: https://www.mediafire.com/file/4juzabrztbjs1ak/INSTALACJA.EXE/file
-  code:
-  download_url_alt:
-  file_name: MARIO FOREVER - EXTRA LEVELS.EXE
-  file_url:
+  - Installer:
+      current: true
+      ver_alt:
+      date: 2016-07-07
+      source_url: https://marioforeverforum.boards.net/thread/69/mario-forever
+      source_url_alt:
+      download_url: https://www.mediafire.com/file/4juzabrztbjs1ak/INSTALACJA.EXE/file
+      code:
+      download_url_alt:
+      file_name: MARIO FOREVER - EXTRA LEVELS.EXE
+      file_url:
+  - Portable:
+      current: true
+      ver_alt:
+      date: 2016-07-07
+      repacker: newlife2017
+      repacker_alt:
+      source_url: https://marioforeverforum.boards.net/thread/69/mario-forever
+      source_url_alt:
+      file_name: MARIO FOREVER - EXTRA LEVELS.zip
+      file_url:
 - game: Super Mario Forever Classic
   game_alt:
   alias:
@@ -25033,7 +25121,7 @@
   author: 烈火战神219
   author_alt: Fire_1220
   type: chinese
-  engine: world-10-engine
+  engine: rainbow-engine
   wiki_zh_url:
   wiki_en_url:
   ver:
@@ -25044,7 +25132,7 @@
   download_url: https://pan.baidu.com/s/1qWpsKMS
   code:
   download_url_alt:
-  file_name: Funny Tanks World Install.exe
+  file_name: Funny Tanks World.exe
   file_url:
 - game: No Place to Hide
   game_alt:
@@ -25337,7 +25425,7 @@
   download_url: http://pan.baidu.com/s/1c0IeZrM
   code:
   download_url_alt:
-  file_name: Install KTL2.zip
+  file_name: KTL2 Single.exe
   file_url:
 - game: Crazy Tanks
   game_alt:
@@ -25455,7 +25543,7 @@
   download_url: https://pan.baidu.com/share/link?uk=4145099982&shareid=26953312
   code:
   download_url_alt:
-  file_name: 安装MF WSW World 1.0.0.5.exe
+  file_name: Mario Forever WSW World V1.0.0.5.exe
   file_url:
 - game: Human Lab World 2
   game_alt:
@@ -25473,7 +25561,7 @@
   download_url: https://pan.baidu.com/s/1kR88J
   code:
   download_url_alt:
-  file_name: install human lab world 2 now!!!!!!.rar
+  file_name: human lab world 2.exe
   file_url:
 - game: CGL Hard Time Beta
   game_alt:
@@ -25549,15 +25637,25 @@
   wiki_zh_url: https://zh.wiki.marioforever.net/wiki/Syzxchulun%27s_Worlds
   wiki_en_url: https://en.wiki.marioforever.net/wiki/Syzxchulun%27s_World_10
   ver:
-  ver_alt:
-  date: 2013-08-05
-  source_url: http://tieba.baidu.com/p/2509403344
-  source_url_alt:
-  download_url: http://pan.baidu.com/s/1mi1yIMk
-  code:
-  download_url_alt:
-  file_name: Install Mario Forever World 10.exe
-  file_url:
+  - 安装版:
+      ver_alt: Installer
+      date: 2013-08-05
+      source_url: http://tieba.baidu.com/p/2509403344
+      source_url_alt:
+      download_url: http://pan.baidu.com/s/1mi1yIMk
+      code:
+      download_url_alt:
+      file_name: Install Mario Forever World 10.exe
+      file_url:
+  - 免安装版:
+      ver_alt: Portable
+      date: 2013-08-05
+      repacker: newlife2017
+      repacker_alt:
+      source_url: http://tieba.baidu.com/p/2509403344
+      source_url_alt:
+      file_name: Mario Forever World 10.zip
+      file_url:
 - game: Mario Forever World 9
   game_alt:
   alias:

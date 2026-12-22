@@ -1,0 +1,40 @@
+ -------------------- Mario Forever World 10 -------------------
+
+                Custom Mario Forever Fans Remake 
+	                  04.08.2013
+         -=============================================-
+	    | Game developed by syzxchulun's group |
+	    | A complete new world on MF engine    |
+    	    | Special thanks to Michael Gdaniec    |
+            | Have a nice playing time!            |
+         -=============================================-
+
+-----------------------------------------------------------------------------
+Hi, you are about to play Mario Forever World 10 made by syzxchulun's work group (China).
+    This game was created with Multimedia Fusion Developer 2 & Mario Forever Editor V1.cca.
+In World 10, there are 4 different kinds of levels, and some of elements that you can't find in the original MF.
+    (For example, I designed a "snowland theme" in the first level of this world.)
+
+Let's see what's new in World 10: (Comparing to my first project: "Mario Forever World 9" based on MMF1.5)
+   +New Themes!
+   +New blocks!!
+   +New Enemies!!!
+   +Check Points!!!!
+   +More secrets!!!!!
+   +Game Options!!!!!!
+   +Save Game Room!!!!!!!
+   +Active World Map!!!!!!!!
+   +Active World Completed!!!!!!!!!
+   +Automatic Frame-link Animation!!!!!!!!!! 
+   +...
+
+This game is called "World 10", so maybe the levels are not easy to beat. If you feel too hard to finish this 
+additional world, complete 8 basic worlds in Mario Forever at first :)
+ 
+-----------------------------------------------------------------------------
+How to control:
+Press Enter to Start!
+Button "Z" to jump, "X" to fire/run. (Recommended, you can change your favors in the Options Menu)
+-----------------------------------------------------------------------------
+
+Have a nice playing time!
