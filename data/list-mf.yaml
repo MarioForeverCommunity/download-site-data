@@ -1,4 +1,22 @@
 ---
+- game: Mario Forever World QT
+  game_alt:
+  author: QuasarYT09
+  author_alt:
+  type: international
+  engine: feather-engine
+  wiki_zh_url:
+  wiki_en_url:
+  ver:
+  ver_alt:
+  date: 2026-12-21
+  source_url: https://www.youtube.com/watch?v=ltgG323xzx8
+  source_url_alt:
+  download_url: https://www.mediafire.com/file/z37agn56nx4qtz6/MF_-_WORLD_QT.rar/file
+  code:
+  download_url_alt:
+  file_name: MF - WORLD QT.rar
+  file_url:
 - game: Luigi Forever Flash
   game_alt:
   tag:
