@@ -17,6 +17,15 @@
 #   code         网盘提取码（可选）
 #   source_url   发布页
 
+- game: XXX Christmas V2.5
+  author: PB Games
+  date: 2026-12-22
+  mwr_ver: '3.0'
+  type: mfel
+  has_bgm: true
+  source_url:
+  download_url: https://www.mediafire.com/file/pkqhzmb1pz8p6e2/XXX_Christmas_V2.5.rar/file
+  file_name: XXX Christmas V2.5.rar
 - game: XXX Xmas V2.5
   author: PB Games
   date: 2026-12-21
