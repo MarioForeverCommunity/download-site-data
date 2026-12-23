@@ -1070,6 +1070,7 @@
   game_alt:
   tag:
   - Single Level
+  - Custom Character
   author: WN-MASKER
   author_alt:
   type: chinese
@@ -1285,6 +1286,7 @@
   tag:
   - Single Level
   - Horror
+  - Custom Character
   author: WN-MASKER
   author_alt:
   type: chinese
@@ -1305,6 +1307,7 @@
   game_alt: アッーウッウッイネイネ！！
   tag:
   - Single Level
+  - Custom Character
   author: WN-MASKER
   author_alt:
   type: chinese
@@ -3583,6 +3586,7 @@
   game_alt:
   tag:
   - Demo
+  - Custom Character
   author: CasperTheMarioForeverFan
   author_alt:
   type: international
@@ -7195,6 +7199,7 @@
   - Single Level
   - Hardcore
   - Kaizo
+  - Custom Character
   author: ƒresh★LAKE
   author_alt:
   type: chinese
@@ -7765,6 +7770,7 @@
   tag:
   - Collab
   - Festive
+  - Custom Character
   author: Ultra Team
   author_alt:
   type: chinese
@@ -9348,6 +9354,8 @@
       file_url:
 - game: Bowser Forever
   game_alt:
+  tag:
+  - Custom Character
   author: BowsertheKoopa
   author_alt:
   type: international
@@ -17447,6 +17455,8 @@
   - AIT
   - The Tower
   - Doge Forever
+  tag:
+  - Custom Character
   author: DET Factory
   author_alt:
   type: chinese
@@ -23892,6 +23902,7 @@
   game_alt: Running Turtle
   tag:
   - Single Level
+  - Custom Character
   author: 神话是我smile
   author_alt:
   type: chinese
@@ -24296,6 +24307,8 @@
   alias:
   - 疯狂的滑稽
   - 狂滑
+  tag:
+  - Custom Character
   author: 快乐mario9
   author_alt: Happy Mario 9
   type: chinese
@@ -24496,6 +24509,8 @@
   alias:
   - 疯狂的滑稽番外篇
   - 狂滑番外篇
+  tag:
+  - Custom Character
   author: 快乐mario9
   author_alt: Happy Mario 9
   type: chinese
