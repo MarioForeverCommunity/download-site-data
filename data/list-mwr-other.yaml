@@ -17,6 +17,15 @@
 #   code         网盘提取码（可选）
 #   source_url   发布页
 
+- game: Mega Adventure - World 16 (Demo)
+  author: DeluxeGamer705
+  date: 2026-12-24
+  mwr_ver: '3.0'
+  type: mfel
+  has_bgm: true
+  source_url: https://www.youtube.com/watch?v=YrUioMU35aQ
+  download_url: https://www.mediafire.com/file/ehp3gzp3hhjhzor/Mega+Adventure+-+World+16.rar/file
+  file_name: Mega Adventure - World 16.rar
 - game: XXX Christmas V2.5
   author: PB Games
   date: 2026-12-22
@@ -1280,7 +1289,7 @@
   mwr_ver: '3.0'
   type: mfel
   has_bgm: true
-  source_url:
+  source_url: https://www.youtube.com/watch?v=z8Uk1fal0bw
   download_url: https://www.mediafire.com/file/ac3wwcobfdvfmhx/Mega+Adventure+-+World+15.rar/file
   file_name: Mega Adventure - World 15.rar
 - game: Turgut's World Part 1
@@ -1390,7 +1399,7 @@
   mwr_ver: '3.0'
   type: mfel
   has_bgm: true
-  source_url:
+  source_url: https://www.youtube.com/watch?v=7dQln7wmsFg
   download_url: https://www.mediafire.com/file/ll0p87nt24vd0js/Mega+Adventure+-+World+14.rar/file
   file_name: Mega Adventure - World 14.rar
 - game: cat mario level 9 remake + extras
@@ -2008,7 +2017,7 @@
   mwr_ver: '3.0'
   type: mfel
   has_bgm: true
-  source_url:
+  source_url: https://www.youtube.com/watch?v=fa0i--bnhnA
   download_url: https://www.mediafire.com/file/y7iip3z9szudyl7/Deluxe's+Older+MWR+Levels.rar/file
   file_name: Deluxe's Older MWR Levels.rar
 - game: Super Mario Forever 2026 1.0 World 3~4
@@ -2070,7 +2079,7 @@
   mwr_ver: '3.0'
   type: mfel
   has_bgm: true
-  source_url:
+  source_url: https://www.youtube.com/watch?v=rqebTR0s1-I
   download_url: https://www.mediafire.com/file/c0wekeqy9rdphdt/Mega+Adventure+-+World+13.rar/file
   file_name: Mega Adventure - World 13(1).rar
 - game: cat mario level 4 remake
@@ -2107,7 +2116,7 @@
   mwr_ver: '3.0'
   type: mfel
   has_bgm: true
-  source_url:
+  source_url: https://www.youtube.com/watch?v=nWtZg_vqMAc
   download_url: https://mega.nz/file/b48hwICB#qaHvc0KQMN4kscke5KVGyzkkGlnVMBFt0fnI4_xrkcI
   file_name: Mega Adventure - World 12(1).rar
 - game: Sunrise Hills
@@ -2143,7 +2152,7 @@
   mwr_ver: '3.0'
   type: mfel
   has_bgm: true
-  source_url:
+  source_url: https://www.youtube.com/watch?v=myh5qmBQ2ao
   download_url: https://www.mediafire.com/file/7qzvym804d1nrk7/Mega+Adventure+-+World+11.rar/file
   file_name: Mega Adventure - World 11(1).rar
 - game: Mario Forever Y-Series v0.5
@@ -2271,7 +2280,7 @@
   mwr_ver: '3.0'
   type: mfel
   has_bgm: true
-  source_url:
+  source_url: https://www.youtube.com/watch?v=rhbzfVEF3Gc
   download_url: https://www.mediafire.com/file/a63v84fyb8fx763/Mega+Adventure+-+World+10.rar/file
   file_name: Mega Adventure - World 10(1).rar
 - game: Super Mario Forever 2025 1.0 Addition
@@ -2381,7 +2390,7 @@
   mwr_ver: '3.0'
   type: mfel
   has_bgm: true
-  source_url:
+  source_url: https://www.youtube.com/watch?v=tS6E0Ks4NI8
   download_url: https://www.mediafire.com/file/rnezoblsq9mf3iw/Mega+Adventure+-+World+9.rar/file
   file_name: Mega Adventure - World 9(1).rar
 - game: Mega Adventure - World 8
@@ -2390,7 +2399,7 @@
   mwr_ver: '3.0'
   type: mfel
   has_bgm: true
-  source_url:
+  source_url: https://www.youtube.com/watch?v=iuXmLhUy4yU
   download_url: https://www.mediafire.com/file/qt2pcgd2mi3mh3h/Mega+Adventure+-+World+8.rar/file
   file_name: Mega Adventure - World 8(1).rar
 - game: Mario Worker Remake Unlimited Letter Worlds Series 0.5 World A
@@ -2417,7 +2426,7 @@
   mwr_ver: '3.0'
   type: mfel
   has_bgm: true
-  source_url:
+  source_url: https://www.youtube.com/watch?v=P7npUHAuFOg
   download_url: https://www.mediafire.com/file/yplsh54h1qqffzy/Mega+Adventure+-+World+7.rar/file
   file_name: Mega Adventure - World 7(2).rar
 - game: Mega Adventure - World 6
@@ -2426,7 +2435,7 @@
   mwr_ver: '3.0'
   type: mfel
   has_bgm: true
-  source_url:
+  source_url: https://www.youtube.com/watch?v=cbAUvu-HxxY
   download_url: https://www.mediafire.com/file/9thp7ys6a82qijt/Mega+Adventure+-+World+6.rar/file
   file_name: Mega Adventure - World 6(1).rar
 - game: Mega Adventure - World 5
@@ -2435,7 +2444,7 @@
   mwr_ver: '3.0'
   type: mfel
   has_bgm: true
-  source_url:
+  source_url: https://www.youtube.com/watch?v=K_1G6t7wB7M
   download_url: https://www.mediafire.com/file/l62iliaucbwserp/Mega+Adventure+-+World+5.rar/file
   file_name: Mega Adventure - World 5(2).rar
 - game: Mega Adventure - World 4
@@ -2444,7 +2453,7 @@
   mwr_ver: '3.0'
   type: mfel
   has_bgm: true
-  source_url:
+  source_url: https://www.youtube.com/watch?v=rPJcEGgCj2k
   download_url: https://www.mediafire.com/file/8ipsb2zz4gwwtes/Mega+Adventure+-+World+4.rar/file
   file_name: Mega Adventure - World 4(2).rar
 - game: LAVA STARLAND
@@ -2475,7 +2484,7 @@
   mwr_ver: '3.0'
   type: mfel
   has_bgm: true
-  source_url:
+  source_url: https://www.youtube.com/watch?v=vyhRoG4wqHs
   download_url: https://www.mediafire.com/file/1gnr0l3k17ip29z/Mega+Adventure+-+World+3.rar/file
   file_name: Mega Adventure - World 3(2).rar
 - game: Mega Adventure - World 2
@@ -2484,7 +2493,7 @@
   mwr_ver: '3.0'
   type: mfel
   has_bgm: true
-  source_url:
+  source_url: https://www.youtube.com/watch?v=f2a7l0ELp0g
   download_url: https://www.mediafire.com/file/d25n39zd8u4k141/Mega+Adventure+-+World+2.rar/file
   file_name: Mega Adventure - World 2(2).rar
 - game: XXX Final Year 2023
@@ -2502,7 +2511,7 @@
   mwr_ver: '3.0'
   type: mfel
   has_bgm: true
-  source_url:
+  source_url: https://www.youtube.com/watch?v=uRKOX2uBloE
   download_url: https://www.mediafire.com/file/ik072i5fah0c5vu/Mega+Adventure+-+World+1.rar/file
   file_name: Mega Adventure - World 1(2).rar
 - game: XXX Star
@@ -2537,7 +2546,7 @@
   mwr_ver: '3.0'
   type: mfel
   has_bgm: true
-  source_url:
+  source_url: https://www.youtube.com/watch?v=kZ4sCccRFaA
   download_url: https://www.mediafire.com/file/1whne0xil2b310r/World+SZ+by+DeluxeGamer705.rar/file
   file_name: World SZ by DeluxeGamer705.rar
 - game: XXX Mushroom
@@ -2582,7 +2591,7 @@
   mwr_ver: '3.0'
   type: mfel
   has_bgm: true
-  source_url:
+  source_url: https://www.youtube.com/watch?v=VVuwaAUwE5g
   download_url: https://www.mediafire.com/file/4b2q17mn3bw53hv/World+CZ+by+DeluxeGamer705.rar/file
   file_name: World CZ by DeluxeGamer705.rar
 - game: Super Mario Bros 5 Forever World 3
