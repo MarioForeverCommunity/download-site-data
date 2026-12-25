@@ -671,13 +671,17 @@
   type: editor
   description:
   image: Mario Worker Android/
-  source_url: https://alexandrogames.altervista.org/mario-worker-android/
-  download_url: https://www.mediafire.com/file/peppr8pao5sxfxd/Mario_Worker_Android_v1.3.1.apk/file
+  source_url: https://alexandrogames.altervista.org/mario-worker-android-v1-5/
+  download_url: https://www.mediafire.com/file/yt04c19fa1jqjq0/Mario_Worker_Android_v1.5.apk/file
   code:
   path_alt: mario-worker-android
-  ver: v1.3.1
-  date: 2021-10-20
-  file_name: mario-worker-android-v1.3.1.apk
+  variants:
+  - v1.5:
+      date: 2024-01-17
+      file_name: Mario Worker Android v1.5.apk
+  - v1.3.1:
+      date: 2021-10-20
+      file_name: Mario Worker Android v1.3.1.apk
 - name: MW全图机器
   author: 无视我233
   type: mwtool
