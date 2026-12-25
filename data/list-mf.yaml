@@ -1,4 +1,25 @@
 ---
+- game: 'Mario Forever: Christmas Special 2026'
+  game_alt:
+  tag:
+  - Christmas
+  - Festive
+  author: Polivoz72
+  author_alt:
+  type: international
+  engine: cloud-engine
+  wiki_zh_url:
+  wiki_en_url:
+  ver:
+  ver_alt:
+  date: 2026-12-25
+  source_url:
+  source_url_alt:
+  download_url: https://app.box.com/s/551tqbu2e8xx052w0kmkkbhh5ucxtloj
+  code:
+  download_url_alt:
+  file_name: MF - Christmas Special 2026.7z
+  file_url:
 - game: Smooth Mario Forever
   game_alt:
   tag:
@@ -14,7 +35,7 @@
   date: 2026-12-22
   source_url: https://www.youtube.com/watch?v=sdrU60wYQm0
   source_url_alt:
-  download_url: https://www.mediafire.com/file/h3i5vsgbp09rd0y/Smooth_Mario_Forever.zip/file
+  download_url: https://www.mediafire.com/file/a0ww1y4jq3zjqur/Smooth_Mario_Forever.zip/file
   code:
   download_url_alt:
   file_name: Smooth Mario Forever.zip
@@ -474,7 +495,7 @@
   engine: mfeditor-based
   wiki_zh_url:
   wiki_en_url:
-  ver:
+  ver: v1.0
   ver_alt:
   date: 2026-10-09
   source_url: https://www.youtube.com/watch?v=76RSfM-aJSE
