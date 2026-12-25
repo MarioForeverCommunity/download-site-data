@@ -17,6 +17,15 @@
 #   code         网盘提取码（可选）
 #   source_url   发布页
 
+- game: XXX Santa V2.5
+  author: PB Games
+  date: 2026-12-24
+  mwr_ver: '3.0'
+  type: mfel
+  has_bgm: true
+  source_url:
+  download_url: https://www.mediafire.com/file/f7rfw43ethwmwsj/XXX_Santa_V2.5.rar/file
+  file_name: XXX Santa V2.5.rar
 - game: Mega Adventure - World 16 (Demo)
   author: DeluxeGamer705
   date: 2026-12-24
