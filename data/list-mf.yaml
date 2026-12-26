@@ -198,6 +198,7 @@
   tag:
   - Story
   - Hardcore
+  - Alt Numbering
   author: Phantom Sapphire
   author_alt:
   type: international
@@ -425,6 +426,8 @@
   game_alt:
   alias:
   - MFCLW
+  tag:
+  - Alt Numbering
   author: FbdFeelingZ
   author_alt:
   type: international
@@ -510,6 +513,8 @@
       file_url:
 - game: 'Mario Forever: Horoscope Worlds Series'
   game_alt:
+  tag:
+  - Alt Numbering
   author: Mario Tube
   author_alt:
   type: international
@@ -1970,6 +1975,7 @@
   tag:
   - Story
   - Hardcore
+  - Alt Numbering
   author: Phantom Sapphire
   author_alt:
   type: international
@@ -4276,6 +4282,8 @@
       file_url:
 - game: 'Mario Worker: Minus Letter Worlds Series'
   game_alt:
+  tag:
+  - Alt Numbering
   author: Xanderstar1456
   author_alt:
   type: international
@@ -5645,6 +5653,8 @@
   file_url:
 - game: Mario Forever Math Symbole Worlds Series
   game_alt:
+  tag:
+  - Alt Numbering
   author: Turkish_bussines
   author_alt:
   type: international
@@ -5830,6 +5840,8 @@
       file_url:
 - game: 'Mario Forever: Dynamic Letter Worlds Series'
   game_alt:
+  tag:
+  - Alt Numbering
   author: MarioT02
   author_alt:
   type: international
@@ -5927,6 +5939,8 @@
   file_url:
 - game: Mario Forever M-Series
   game_alt:
+  tag:
+  - Alt Numbering
   author: Tomek839839
   author_alt:
   type: international
@@ -6621,6 +6635,8 @@
       file_url:
 - game: 'Mario Forever: Equal Worlds Series'
   game_alt:
+  tag:
+  - Alt Numbering
   author: Xanderstar1456
   author_alt:
   type: international
@@ -7654,6 +7670,8 @@
       file_url:
 - game: Mario Forever Croatian Letter Worlds Series
   game_alt:
+  tag:
+  - Alt Numbering
   author: rAgnarok5
   author_alt:
   type: international
@@ -8142,6 +8160,8 @@
   file_url:
 - game: 'Mario Forever: Slashed Letter World Series'
   game_alt:
+  tag:
+  - Alt Numbering
   author: MarioT02
   author_alt:
   type: international
@@ -8820,6 +8840,8 @@
   game_alt:
   alias:
   - MFFLWS
+  tag:
+  - Alt Numbering
   author: Bullex
   author_alt:
   type: international
@@ -10311,6 +10333,8 @@
   file_url:
 - game: 'Mario Forever: Weird Letter Worlds Series'
   game_alt:
+  tag:
+  - Alt Numbering
   author: MarioT02
   author_alt:
   type: international
@@ -10753,6 +10777,8 @@
       file_url:
 - game: Mario Forever Cedilla Worlds Series
   game_alt:
+  tag:
+  - Alt Numbering
   author: İlyas El Gourcifi
   author_alt:
   type: international
@@ -10903,6 +10929,8 @@
   file_url:
 - game: 'Mario Forever: F-Series'
   game_alt:
+  tag:
+  - Alt Numbering
   author: MJXXX
   author_alt:
   type: international
@@ -11094,6 +11122,8 @@
       file_url:
 - game: 'Mario Forever: Reverse Number Worlds Series'
   game_alt:
+  tag:
+  - Alt Numbering
   author: MarioT02
   author_alt:
   type: international
@@ -11570,6 +11600,7 @@
   game_alt:
   tag:
   - Birthday
+  - Alt Numbering
   author: Kavex
   author_alt:
   type: international
@@ -13822,6 +13853,7 @@
   game_alt:
   tag:
   - Demo
+  - Alt Numbering
   author: Hyper Somario
   author_alt:
   type: international
@@ -13888,6 +13920,8 @@
       file_url:
 - game: 'Mario Forever: The T Series'
   game_alt:
+  tag:
+  - Alt Numbering
   author: EMK8700
   author_alt:
   type: international
@@ -13937,6 +13971,8 @@
       file_url:
 - game: Mario Forever H Series
   game_alt:
+  tag:
+  - Alt Numbering
   author: mario2233
   author_alt:
   type: international
@@ -14400,6 +14436,8 @@
       file_url:
 - game: 'Mario Forever: Vietnamese Letter Worlds Series'
   game_alt:
+  tag:
+  - Alt Numbering
   alias:
   - VNLWS
   - 越南字母世界
@@ -15785,6 +15823,8 @@
   file_url:
 - game: 'Mario Worker: Letter Worlds Series'
   game_alt:
+  tag:
+  - Alt Numbering
   alias:
   - 字母世界
   - MWLWS
@@ -16411,6 +16451,8 @@
   file_url:
 - game: Mario Forever Hebrew Letter Worlds Series
   game_alt:
+  tag:
+  - Alt Numbering
   author: RafaelVitória
   author_alt:
   type: international
@@ -16429,6 +16471,8 @@
   file_url:
 - game: 'Mario Forever: Polish Letter Worlds'
   game_alt:
+  tag:
+  - Alt Numbering
   alias:
   - 波兰字母世界
   author: crist1919
@@ -16745,6 +16789,9 @@
       file_url:
 - game: MARIO FOREVER - KATAKANA WORLDS
   game_alt:
+  tag:
+  - Alt Numbering
+  - Cancelled
   author: Xykijun
   author_alt:
   type: international
@@ -20016,6 +20063,8 @@
       file_url:
 - game: 'Mario Forever: Russian Letter Worlds Series'
   game_alt:
+  tag:
+  - Alt Numbering
   author: JUE13
   author_alt:
   type: international
@@ -20177,6 +20226,8 @@
   file_url:
 - game: 'Mario Forever: non-Vietnamese Letter Worlds Series'
   game_alt:
+  tag:
+  - Alt Numbering
   author: JoséLPK.CF&MF
   author_alt:
   type: international
