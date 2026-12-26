@@ -438,7 +438,7 @@
   - Full Release:
       ver_alt:
       date: 2026-11-09
-      source_url: https://www.youtube.com/watch?v=KrHmnWo5hHo
+      source_url: ~https://www.youtube.com/watch?v=KrHmnWo5hHo
       source_url_alt:
       download_url: https://www.mediafire.com/file/39a8vivo8zs28o1/Mario_Forever_Complex_Letter_Worlds_Series.zip/file
       code:
@@ -448,7 +448,7 @@
   - v0.5:
       ver_alt:
       date: 2026-10-24
-      source_url: https://www.youtube.com/watch?v=TViNAXGocqw
+      source_url: ~https://www.youtube.com/watch?v=TViNAXGocqw
       source_url_alt:
       download_url: https://www.mediafire.com/file/bloqbuywgk7p60t/Mario_Forever_Complex_Letter_Worlds_v0.5.zip/file
       code:
@@ -1694,7 +1694,7 @@
   ver:
   ver_alt:
   date: 2026-05-29
-  source_url: https://www.youtube.com/watch?v=A-_Upx6v5ns
+  source_url: ~https://www.youtube.com/watch?v=A-_Upx6v5ns
   source_url_alt:
   download_url: https://www.mediafire.com/file/hpp3qozk75912uz
   code:
@@ -1933,7 +1933,7 @@
   - v2.5:
       ver_alt:
       date: 2026-09-22
-      source_url: https://www.youtube.com/watch?v=ge_LjCft-Hs
+      source_url: ~https://www.youtube.com/watch?v=ge_LjCft-Hs
       source_url_alt:
       download_url: https://www.mediafire.com/file/5yp8smn8iwvwbtc
       code:
@@ -1943,7 +1943,7 @@
   - v2.0:
       ver_alt:
       date: 2026-05-08
-      source_url: https://www.youtube.com/watch?v=hEvx5wG8HvY
+      source_url: ~https://www.youtube.com/watch?v=hEvx5wG8HvY
       source_url_alt:
       download_url: https://www.mediafire.com/file/h17oj43438piror
       code:
@@ -1953,7 +1953,7 @@
   - v1.5:
       ver_alt:
       date: 2026-05-05
-      source_url: https://www.youtube.com/watch?v=Z-aWqPMUsfo
+      source_url: ~https://www.youtube.com/watch?v=Z-aWqPMUsfo
       source_url_alt:
       download_url: https://www.mediafire.com/file/mdcj9dwqlrey09n
       code:
@@ -1963,7 +1963,7 @@
   - v1.0:
       ver_alt:
       date: 2026-04-26
-      source_url: https://www.youtube.com/watch?v=BUz_cYzikNk
+      source_url: ~https://www.youtube.com/watch?v=BUz_cYzikNk
       source_url_alt:
       download_url: https://www.mediafire.com/file/c10mu9w0dcx9j8e
       code:
@@ -6584,7 +6584,7 @@
   - Beta v0.4:
       ver_alt:
       date: 2024-06-26
-      source_url: https://www.youtube.com/watch?v=sM9Gh8icOnUs
+      source_url: https://www.youtube.com/watch?v=sM9Gh8icOnU
       source_url_alt:
       download_url: https://www.mediafire.com/download/77rd9wzh035a2k3/Mario+Forever+-+Horrible+Night+Beta+V0.4.rar
       code:
@@ -6854,7 +6854,7 @@
   - v3.0.2:
       ver_alt:
       date: 2024-06-17
-      source_url: https://www.youtube.com/watch?v=UENCHrDVOSc
+      source_url: ~https://www.youtube.com/watch?v=UENCHrDVOSc
       source_url_alt:
       download_url: https://www.mediafire.com/file/jalrmakrxib52un/MF_-_INSANE_WORLDS_SERIES_VER_3.0.2.rar/file
       code:
@@ -6864,7 +6864,7 @@
   - v3.0:
       ver_alt:
       date: 2024-06-11
-      source_url: https://www.youtube.com/watch?v=UENCHrDVOSc
+      source_url: ~https://www.youtube.com/watch?v=UENCHrDVOSc
       source_url_alt:
       download_url: https://www.mediafire.com/file/0jbt9a24qtd80k0/MF_-_INSANE_WORLDS_SERIES_VER_3.0.rar/file
       code:
@@ -6874,7 +6874,7 @@
   - v2.0.1:
       ver_alt:
       date: 2024-03-26
-      source_url: https://www.youtube.com/watch?v=RzEMSSur164
+      source_url: ~https://www.youtube.com/watch?v=RzEMSSur164
       source_url_alt:
       download_url: https://www.mediafire.com/file/sqe1llnvgri2o6e/MF_-_INSANE_WORLDS_SERIES_VER_2.0.1.rar/file
       code:
@@ -6884,7 +6884,7 @@
   - v2.0:
       ver_alt:
       date: 2024-03-21
-      source_url: https://www.youtube.com/watch?v=RzEMSSur164
+      source_url: ~https://www.youtube.com/watch?v=RzEMSSur164
       source_url_alt:
       download_url: https://www.mediafire.com/file/iajbnc1e508zg8x/MF_-_INSANE_WORLDS_SERIES_VER_2.0.rar/file
       code:
@@ -6894,7 +6894,7 @@
   - v2.0 Demo Bugfix:
       ver_alt:
       date: 2023-06-27
-      source_url: https://www.youtube.com/watch?v=OcLiQG2wBM4
+      source_url: ~https://www.youtube.com/watch?v=OcLiQG2wBM4
       source_url_alt:
       download_url: https://www.mediafire.com/file/4pxeo5o8lne1yc6/MF_-_INSANE_WORLDS_SERIES_VER_2.0_DEMO_Bugfix_version.zip/file
       code:
@@ -6904,7 +6904,7 @@
   - v1.5:
       ver_alt:
       date: 2022-09-25
-      source_url: https://www.youtube.com/watch?v=Sh5f4Ma9gpU
+      source_url: ~https://www.youtube.com/watch?v=Sh5f4Ma9gpU
       source_url_alt:
       download_url: https://www.mediafire.com/file/rwuepb5lgj42qqm/MF_-_INSANE_WORLDS_SERIES_v1.5.zip/file
       code:
@@ -6914,7 +6914,7 @@
   - v1.0:
       ver_alt:
       date: 2022-04-09
-      source_url: https://www.youtube.com/watch?v=oS1aYBCfArI
+      source_url: ~https://www.youtube.com/watch?v=oS1aYBCfArI
       source_url_alt:
       download_url:
       code:
@@ -7682,7 +7682,7 @@
   - v0.3:
       ver_alt:
       date: 2024-02-21
-      source_url: https://www.youtube.com/watch?v=8cKo6UC2I14
+      source_url: ~https://www.youtube.com/watch?v=8cKo6UC2I14
       source_url_alt:
       download_url: https://www.mediafire.com/file/6en8yrnmjxh669n/MFCLWS_-_V0.3_Update.zip/file
       code:
@@ -7692,7 +7692,7 @@
   - World Ć:
       ver_alt:
       date: 2024-02-17
-      source_url: https://www.youtube.com/watch?v=yXWMLC_68vA
+      source_url: ~https://www.youtube.com/watch?v=yXWMLC_68vA
       source_url_alt:
       download_url: https://www.mediafire.com/file/odf5fq4judvpwb2/MFCLWS_-_World_%25C4%2586.zip/file
       code:
@@ -8638,7 +8638,7 @@
   - v2.0:
       ver_alt:
       date: 2023-12-26
-      source_url: https://www.youtube.com/watch?v=6eAN8zOlf64
+      source_url: ~https://www.youtube.com/watch?v=6eAN8zOlf64
       source_url_alt:
       download_url: https://www.mediafire.com/file/mh7pa0b42ukvgi1/MF_-_CRAZY_HOLIDAYS_VER_2.0_final_bugfix.rar/file
       code:
@@ -8648,7 +8648,7 @@
   - v1.5:
       ver_alt:
       date: 2023-12-07
-      source_url: https://www.youtube.com/watch?v=FSXVx3hnqrM
+      source_url: ~https://www.youtube.com/watch?v=FSXVx3hnqrM
       source_url_alt:
       download_url: https://www.mediafire.com/file/570o5wa3kq8grcp/MF_-_CRAZY_HOLIDAYS_VER_1.5.zip/file
       code:
@@ -8658,7 +8658,7 @@
   - v1.0:
       ver_alt:
       date: 2022-12-24
-      source_url: https://www.youtube.com/watch?v=8uWr0p9ESAc
+      source_url: ~https://www.youtube.com/watch?v=8uWr0p9ESAc
       source_url_alt:
       download_url: https://www.mediafire.com/file/aflhuyqitk82qhy/MF_-_CRAZY_HOLIDAYS.zip/file
       code:
@@ -8720,7 +8720,7 @@
       current: true
       ver_alt:
       date: 2023-12-12
-      source_url: https://www.youtube.com/watch?v=SVU_vNQ3qcM
+      source_url: ~https://www.youtube.com/watch?v=SVU_vNQ3qcM
       source_url_alt:
       download_url: https://mega.nz/file/4eYmlYob#tN9RHj-1ux-1flu6fknnuuk3gUERNkDEuL7rvIA9pQI
       code:
@@ -8733,7 +8733,7 @@
       date: 2023-12-12
       repacker: newlife2017
       repacker_alt:
-      source_url: https://www.youtube.com/watch?v=SVU_vNQ3qcM
+      source_url: ~https://www.youtube.com/watch?v=SVU_vNQ3qcM
       source_url_alt:
       file_name: MARIO FOREVER - 20th ANNIVERSARY EDITION TOURNAMENT.zip
       file_url:
@@ -9759,7 +9759,7 @@
       current: true
       ver_alt:
       date: 2023-07-23
-      source_url: https://www.youtube.com/watch?v=-BaTZtwFABM
+      source_url: ~https://www.youtube.com/watch?v=-BaTZtwFABM
       source_url_alt:
       download_url: https://www.mediafire.com/file/q5bebx195mjdoy9/Mario+Forever+Worlds+2018+-+2022.exe/file
       code:
@@ -9770,7 +9770,7 @@
       current: true
       ver_alt:
       date: 2023-07-23
-      source_url: https://www.youtube.com/watch?v=-BaTZtwFABM
+      source_url: ~https://www.youtube.com/watch?v=-BaTZtwFABM
       source_url_alt:
       download_url: https://www.mediafire.com/file/8ohovasozzze82j/Mario+Forever+Worlds+2018+-+2022.apk/file
       code:
@@ -10092,7 +10092,7 @@
   - v2.0:
       ver_alt:
       date: 2023-05-09
-      source_url: https://www.youtube.com/watch?v=ski03R_Ihag
+      source_url: ~https://www.youtube.com/watch?v=ski03R_Ihag
       source_url_alt:
       download_url: https://www.mediafire.com/file/87q8lzii8purg4m/MF_-_ORDINARY_WORLDS_VER_2.0.zip/file
       code:
@@ -10102,7 +10102,7 @@
   - v1.5:
       ver_alt:
       date: 2023-01-23
-      source_url: https://www.youtube.com/watch?v=R4UOlFcDq1k
+      source_url: ~https://www.youtube.com/watch?v=R4UOlFcDq1k
       source_url_alt:
       download_url: https://www.mediafire.com/file/twe0rhhyra628y9/MF_-_ORDINARY_WORLDS_VER_1.5.zip/file
       code:
@@ -10112,7 +10112,7 @@
   - v1.0:
       ver_alt:
       date: 2023-01-01
-      source_url: https://www.youtube.com/watch?v=Nt5aSYHZ--U
+      source_url: ~https://www.youtube.com/watch?v=Nt5aSYHZ--U
       source_url_alt:
       download_url: https://www.mediafire.com/file/nd35tcgxd1lnf0n/MF_-_ORDINARY_WORLDS_VER_1.0.zip/file
       code:
@@ -10222,7 +10222,7 @@
       current: true
       ver_alt:
       date: 2023-04-28
-      source_url: https://www.youtube.com/watch?v=5QPoY-4_CwY
+      source_url: ~https://www.youtube.com/watch?v=5QPoY-4_CwY
       source_url_alt:
       download_url: https://mega.nz/file/pSZiRTzD#TlNMu75ehTmI7-VG5rbAatEL5LVszIx6uGTtdrL_z-A
       code:
@@ -10235,7 +10235,7 @@
       repacker: newlife2017
       repacker_alt:
       date: 2023-04-28
-      source_url: https://www.youtube.com/watch?v=5QPoY-4_CwY
+      source_url: ~https://www.youtube.com/watch?v=5QPoY-4_CwY
       source_url_alt:
       file_name: Mario Forever - Alphabet's Lost Levels.zip
       file_url:
@@ -10250,7 +10250,7 @@
   ver:
   ver_alt:
   date: 2023-04-25
-  source_url: https://www.youtube.com/watch?v=cPUv1Jyse9k
+  source_url: ~https://www.youtube.com/watch?v=cPUv1Jyse9k
   source_url_alt:
   download_url: https://www.mediafire.com/file/lzhi4yxknqzusqa/Mario_Forever_Ice_Version.exe/file
   code:
@@ -13983,7 +13983,7 @@
   - v1.2.3:
       ver_alt:
       date: 2022-02-02
-      source_url: https://www.youtube.com/watch?v=orKobh-guIA
+      source_url: ~https://www.youtube.com/watch?v=orKobh-guIA
       source_url_alt:
       download_url: https://www.mediafire.com/file/a2sz7u1yp3f5l8o/MF_HSv1.2.3.rar/file
       code:
@@ -13993,7 +13993,7 @@
   - v1.2.1:
       ver_alt:
       date: 2022-02-02
-      source_url: https://www.youtube.com/watch?v=orKobh-guIA
+      source_url: ~https://www.youtube.com/watch?v=orKobh-guIA
       source_url_alt:
       download_url:
       code:
@@ -14003,7 +14003,7 @@
   - v1.2:
       ver_alt:
       date: 2022-02-02
-      source_url: https://www.youtube.com/watch?v=orKobh-guIA
+      source_url: ~https://www.youtube.com/watch?v=orKobh-guIA
       source_url_alt:
       download_url:
       code:
@@ -14013,7 +14013,7 @@
   - v1.0.2:
       ver_alt:
       date: 2018-07-20
-      source_url: https://www.youtube.com/watch?v=Z4Y9iqIHgdA
+      source_url: ~https://www.youtube.com/watch?v=Z4Y9iqIHgdA
       source_url_alt:
       download_url: http://www.mediafire.com/file/t3ke6o9y75d4idd/MF_HSv1.0.2.zip
       code:
@@ -14023,7 +14023,7 @@
   - World H7:
       ver_alt:
       date: 2016-08-24
-      source_url: https://www.youtube.com/watch?v=shamvrnCZ4U
+      source_url: ~https://www.youtube.com/watch?v=shamvrnCZ4U
       source_url_alt:
       download_url: http://www.mediafire.com/download/7xau7k5qw3zl4d7/Mario_Forever_World_H7.rar
       code:
@@ -14033,7 +14033,7 @@
   - World H6:
       ver_alt:
       date: 2016-04-23
-      source_url: https://www.youtube.com/watch?v=uu3wNBB-nBc
+      source_url: ~https://www.youtube.com/watch?v=uu3wNBB-nBc
       source_url_alt:
       download_url:
       code:
@@ -14051,7 +14051,7 @@
   ver:
   ver_alt:
   date: 2022-02-01
-  source_url: https://www.youtube.com/watch?v=oG5d6Jf8o6k
+  source_url: ~https://www.youtube.com/watch?v=oG5d6Jf8o6k
   source_url_alt:
   download_url: https://www.mediafire.com/file/qg66mx4nr2zy2jh/Mario_Forever_Hjb_World5.exe/file
   code:
@@ -14346,7 +14346,7 @@
   ver:
   ver_alt:
   date: 2021-12-25
-  source_url: https://www.youtube.com/watch?v=5eK4iUXc5LQ
+  source_url: ~https://www.youtube.com/watch?v=5eK4iUXc5LQ
   source_url_alt:
   download_url: https://www.mediafire.com/file/tn5pzm9sp80l9aa/MF_-_CHRISTMAS_WAY.zip/file
   code:
@@ -14535,7 +14535,7 @@
   ver:
   ver_alt:
   date: 2021-10-28
-  source_url: https://www.youtube.com/watch?v=rshdHxFuC9U
+  source_url: ~https://www.youtube.com/watch?v=rshdHxFuC9U
   source_url_alt:
   download_url: https://www.mediafire.com/file/vx2b3l0o9uw2rg3/Mario_Forever_World_Alternative.exe/file
   code:
@@ -16462,7 +16462,7 @@
   ver: v0.5
   ver_alt:
   date: 2021-02-07
-  source_url: https://www.youtube.com/watch?v=T8CbPJpsaqY
+  source_url: ~https://www.youtube.com/watch?v=T8CbPJpsaqY
   source_url_alt:
   download_url: https://www.mediafire.com/file/20cr60bpaoollsz/Mario_Forever_Hebrew_Letter_Worlds_Series_0.5.rar/file
   code:
@@ -20135,6 +20135,7 @@
   tag:
   - Story
   - Hardcore
+  - Alt Numbering
   alias:
   - 音乐世界
   - 音符世界
@@ -20899,6 +20900,7 @@
   tag:
   - Story
   - Hardcore
+  - Alt Numbering
   alias:
   - 黑洞服务器
   author: Phantom Sapphire
@@ -21110,7 +21112,7 @@
   ver:
   ver_alt:
   date: 2018-05-06
-  source_url: https://www.youtube.com/watch?v=GJqVY8PR1To
+  source_url: ~https://www.youtube.com/watch?v=GJqVY8PR1To
   source_url_alt:
   download_url: http://www.mediafire.com/file/h05ev0jftoaf7uw/MFWorlds_16-17.exe/file
   code:
@@ -22130,7 +22132,7 @@
   - v2.0.5:
       ver_alt:
       date: 2017-06-26
-      source_url: https://www.youtube.com/watch?v=eQnEEg9WU4Y
+      source_url: ~https://www.youtube.com/watch?v=eQnEEg9WU4Y
       source_url_alt:
       download_url: http://www.mediafire.com/file/ri50h9kcbt8mia8/Mario+Forever+2016+V2.0.5.rar/file
       code:
@@ -22447,7 +22449,7 @@
   ver:
   ver_alt:
   date: 2017-03-11
-  source_url: https://www.youtube.com/watch?v=Y3ZhKEQ6Ffo
+  source_url: ~https://www.youtube.com/watch?v=Y3ZhKEQ6Ffo
   source_url_alt:
   download_url: http://www.mediafire.com/file/yqo67vblh51kszy/Mario_Forever_-_Chaos_World.rar/file
   code:
@@ -22907,7 +22909,7 @@
   - v4.3:
       ver_alt:
       date: 2016-09-01
-      source_url: https://www.youtube.com/watch?v=7fqkuevHphI
+      source_url: ~https://www.youtube.com/watch?v=7fqkuevHphI
       source_url_alt:
       download_url: http://www.mediafire.com/download/3lizj80be1qikzx/Mario_Forever_2014_v4.3.rar
       code:
@@ -22917,7 +22919,7 @@
   - v4.0.1:
       ver_alt:
       date: 2015-03-21
-      source_url: https://www.youtube.com/watch?v=vNKjTYEWsjM
+      source_url: ~https://www.youtube.com/watch?v=vNKjTYEWsjM
       source_url_alt:
       download_url: http://www.mediafire.com/download/3lizj80be1qikzx/Mario_Forever_2014_v4.3.rar
       code:
@@ -22955,6 +22957,8 @@
       file_url:
 - game: 'Mario Forever: Order Of Fate'
   game_alt:
+  tag:
+  - Alt Numbering
   alias:
   - MFOoF
   author: Phantom Sapphire
@@ -23159,7 +23163,7 @@
   ver:
   ver_alt:
   date: 2016-07-22
-  source_url: https://www.youtube.com/watch?v=fwtaSvIaDr4
+  source_url: ~https://www.youtube.com/watch?v=fwtaSvIaDr4
   source_url_alt:
   download_url: ~http://dropmefiles.com/MqOvq
   code:
@@ -23421,7 +23425,7 @@
   ver: v0.5 Bugfix
   ver_alt:
   date: 2016-04-01
-  source_url: https://www.youtube.com/watch?v=q_qEQMXzlnM
+  source_url: ~https://www.youtube.com/watch?v=q_qEQMXzlnM
   source_url_alt:
   download_url: https://drive.google.com/file/d/0B2x3kVslR3wgSXVfdDMtQlN6SGM
   code:
@@ -23537,7 +23541,7 @@
   ver: World 12
   ver_alt:
   date: 2016-01-01
-  source_url: https://www.youtube.com/watch?v=EaTzfd-NQ8A
+  source_url: ~https://www.youtube.com/watch?v=EaTzfd-NQ8A
   source_url_alt:
   download_url: https://www.mediafire.com/file/kbkzg8vad20mje5/Mario_Forever_2014_Continuous%253BWorld_12.rar/file
   code:
@@ -23622,6 +23626,8 @@
   file_url:
 - game: Mario Forever World PS
   game_alt:
+  tag:
+  - Alt Numbering
   author: Phantom Sapphire
   author_alt:
   type: international
@@ -23649,7 +23655,7 @@
   ver: Bugfix
   ver_alt:
   date: 2015-09-04
-  source_url: https://www.youtube.com/watch?v=YESkIh-sUw8
+  source_url: ~https://www.youtube.com/watch?v=YESkIh-sUw8
   source_url_alt:
   download_url: https://www.mediafire.com/file/sd47z344lb2ij4e/Human_Lab_X_Bugfix.rar/file
   code:
