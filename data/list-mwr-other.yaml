@@ -17,6 +17,15 @@
 #   code         网盘提取码（可选）
 #   source_url   发布页
 
+- game: XXX Space
+  author: PB Games
+  date: 2026-12-29
+  mwr_ver: '3.0'
+  type: mfel
+  has_bgm: true
+  source_url:
+  download_url: https://www.mediafire.com/file/fy2ksmv1fxluuow/XXX_Space.rar/file
+  file_name: XXX Space.rar
 - game: XXX Overworld
   author: PB Games
   date: 2026-12-28
