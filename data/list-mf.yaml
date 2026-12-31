@@ -1,4 +1,24 @@
 ---
+- game: 'Mario Forever: Bowser And Dry Bowser At The Same Time'
+  game_alt:
+  tag:
+  - Single Level
+  author: NayaneMarinho
+  author_alt:
+  type: international
+  engine: better-engine
+  wiki_zh_url:
+  wiki_en_url:
+  ver: v1.0.0
+  ver_alt:
+  date: 2026-12-26
+  source_url: https://gamejolt.com/games/bowseranddrybowseratthesametime/1137283
+  source_url_alt:
+  download_url: https://gamejolt.com/get/build?game=1137283&build=2119765
+  code:
+  download_url_alt:
+  file_name: bowser-and-dry-bowser-at-the-same-time.exe
+  file_url:
 - game: 'Mario Forever: Christmas Special 2026'
   game_alt:
   tag:
