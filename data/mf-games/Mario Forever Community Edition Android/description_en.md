@@ -1,8 +1,21 @@
 An Android port of MF:CE, based on the open source code
 
-* **[Download v2.2.2.6](https://file.marioforever.net/mario-forever/games/mobile-fangames/Meteo%20Dream/Mario%20Forever%20Community%20Edition%202.2.2.6%20Android.apk)** ([Mirror link on GitHub](https://github.com/KHwang9883/mf-community-edition/releases/download/v2.2.2.6/Mario.Forever.Community.Edition.2.2.2.6.Android.apk))
+* **[Download v2.2.3](https://file.marioforever.net/mario-forever/games/mobile-fangames/Meteo%20Dream/Mario%20Forever%20Community%20Edition%202.2.3%20Android.apk)** ([Mirror link on GitHub](https://github.com/KHwang9883/mf-community-edition/releases/download/v2.2.3/Mario.Forever.Community.Edition.2.2.3.Android.apk))
 
 Source code: https://github.com/KHwang9883/mf-community-edition/tree/port/android
+
+## v2.2.3 Changes
+- Sync upstream
+- Fixed an issue where the right-to-left layout can cause terrain issues
+
+## v2.2.2.7 Changes
+
+- **Haptic feedback for touch controls.** Virtual buttons give a short, crisp pulse when pressed, and the virtual stick gives a lighter tick when it enters a new direction. **Controls → Touch → Vibration** is enabled by default.
+- **Optional feedback on button release.** Enable **Controls → Touch → Release Haptics** for a lighter pulse when you lift your finger, like the feel of a physical button springing back. This setting is off by default and can be enabled independently of press feedback. Both options respect Android’s system haptic feedback setting.
+- **Keep touch controls visible.** Enable **Controls → Touch → Always Show** to keep the on-screen buttons visible while using a controller or keyboard.
+- **Import saves from ZIP files.** You can now select a ZIP archive or a save folder. The game checks that the archive contains a valid save before asking you to overwrite your existing data. If validation fails, the game reports that the file is unsupported.
+- **All files access prompt on Android.** On Android 11 and later, the game checks this permission when you reach the main menu and offers to open Android Settings if access is disabled. This permission is required to import custom skins and to import or export saves in shared folders such as Downloads.
+- **Update Godot-TE to 4.7.3-rc5.**
 
 ## v2.2.2.6 Changes
 
