@@ -650,6 +650,16 @@
   wiki_en_url: https://en.wiki.marioforever.net/wiki/Mario_Forever:_Community_Edition
   repo: https://github.com/KHwang9883/mf-community-edition/tree/port/android
   ver:
+  - v2.2.3 Android:
+      ver_alt:
+      date: 2026-12-31
+      source_url: https://www.marioforever.net/thread-3943-1-1.html
+      source_url_alt: https://marioforever.space/topic/77/mario-forever-community-edition-android-port
+      download_url: https://github.com/KHwang9883/mf-community-edition/releases/download/v2.2.3/Mario.Forever.Community.Edition.2.2.3.Android.apk
+      code:
+      download_url_alt:
+      file_name: Mario Forever Community Edition 2.2.3 Android.apk
+      file_url:
   - v2.2.2.7 Android:
       ver_alt:
       date: 2026-12-11
@@ -4906,13 +4916,34 @@
   video_zh:
   - 通关录像（七地一天）: https://www.bilibili.com/video/BV1A9zCYPE3p/
   ver:
-  - v2.2.2 Windows:
-      ver_alt:
-      date: 2026-09-30
+  - v2.2.3 Windows:
       current: true
+      ver_alt:
+      date: 2026-12-31
       source_url: https://marioforever.space/topic/64/mario-forever-community-edition-latest-version
       source_url_alt: https://www.youtube.com/watch?v=EZvw8VhmxYo
       download_url: https://nx.wtf/s/aVtZ?path=Games%2FMario%20Forever%20-%20Community%20Edition
+      code:
+      download_url_alt: https://github.com/meteo-dream/mf-community-edition/releases/download/v2.2.3/Mario.Forever.Community.Edition.2.2.3.Windows.zip
+      file_name: Mario Forever Community Edition 2.2.3 Windows.zip
+      file_url:
+  - v2.2.3 Linux:
+      current: true
+      ver_alt:
+      date: 2026-12-31
+      source_url: https://marioforever.space/topic/64/mario-forever-community-edition-latest-version
+      source_url_alt: https://www.youtube.com/watch?v=EZvw8VhmxYo
+      download_url: https://nx.wtf/s/aVtZ?path=Games%2FMario%20Forever%20-%20Community%20Edition
+      code:
+      download_url_alt: https://github.com/meteo-dream/mf-community-edition/releases/download/v2.2.3/Mario.Forever.Community.Edition.2.2.3.Linux.zip
+      file_name: Mario Forever Community Edition 2.2.3 Linux.zip
+      file_url:
+  - v2.2.2 Windows:
+      ver_alt:
+      date: 2026-09-30
+      source_url: https://marioforever.space/topic/64/mario-forever-community-edition-latest-version
+      source_url_alt: https://www.youtube.com/watch?v=EZvw8VhmxYo
+      download_url: https://nx.wtf/s/aVtZ?path=Games%2FOld%2520Versions%2520%28Archive%29%2FMario%2520Forever%2520-%2520Community%2520Edition
       code:
       download_url_alt: https://github.com/meteo-dream/mf-community-edition/releases/download/v2.2.2/Mario.Forever.Community.Edition.2.2.2.Windows.zip
       file_name: Mario Forever Community Edition 2.2.2 Windows.zip
@@ -4920,10 +4951,9 @@
   - v2.2.2 Linux:
       ver_alt:
       date: 2026-09-30
-      current: true
       source_url: https://marioforever.space/topic/64/mario-forever-community-edition-latest-version
       source_url_alt: https://www.youtube.com/watch?v=EZvw8VhmxYo
-      download_url: https://nx.wtf/s/aVtZ?path=Games%2FMario%20Forever%20-%20Community%20Edition
+      download_url: https://nx.wtf/s/aVtZ?path=Games%2FOld%2520Versions%2520%28Archive%29%2FMario%2520Forever%2520-%2520Community%2520Edition
       code:
       download_url_alt: https://github.com/meteo-dream/mf-community-edition/releases/download/v2.2.2/Mario.Forever.Community.Edition.2.2.2.Linux.zip
       file_name: Mario Forever Community Edition 2.2.2 Linux.zip
