@@ -1,7 +1,7 @@
  Mario Forever - Winter Warmth README
 ---------------------★☆★-------------------
 1.Greetings
-    I am very grateful for choosing this one from the vast number of MF games. Although only half of the whole game is presented this time, I believe that as long as you experience it with your heart, you can feel its uniqueness, enjoy it, and look forward to the full version:)
+    I am very grateful for choosing this one from the vast number of MF games.
     The next content is answering some questions about the controls, as well as some cautions when playing. In order to get the best experience, please read this text carefully:)
     Hope you can enjoy it:)
 ----------------------------------------------
@@ -24,5 +24,5 @@
 4. Goals
     Different from the traditional MF games, the condition for stage clear is not to reach the destination, but to collect Warm Jewels with the help of task hints and your partner. Please try your best to collect all the Warm Jewels.
 ----------------------------------------------
-5. If all is well......
+5. If everything's ready
     Then start your journey now. Good luck!
