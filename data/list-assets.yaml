@@ -419,6 +419,20 @@
   ver: v3
   date: 2024-01-25
   file_name: Ninji Run Race Mod_v3（需要Fini和QuickHash object）.mfa
+- name: Better Engine
+  alias:
+  - BE
+  author: AltF4tter
+  type: engine
+  image: BE.webp
+  source_url: https://www.youtube.com/watch?v=Te1LUfnghCM
+  download_url: https://www.mediafire.com/file/nys8k30v8ypmig8/Better_Engine_v2.0.mfa/file
+  code:
+  path: RE系引擎及其二次开发
+  path_alt: rainbow-engine-based
+  ver: v2.0
+  date: 2023-12-08
+  file_name: Better Engine v2.0.mfa
 - name: SMM Objects Extension for UEL
   alias:
   - 马造
