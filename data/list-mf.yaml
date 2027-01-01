@@ -1,4 +1,38 @@
 ---
+- game: Mario Forever The New Year 2027
+  game_alt:
+  tag:
+  - New Year
+  alias:
+  - MFTNY2027
+  - MFTNY27
+  author: 小胖有萌新
+  author_alt: XIAOPANG
+  type: chinese
+  engine: ultra-edition
+  wiki_zh_url:
+  wiki_en_url:
+  ver:
+  - Fix1:
+      ver_alt:
+      date: 2027-01-01
+      source_url: https://www.marioforever.net/thread-4027-1-1.html
+      source_url_alt:
+      download_url: https://pan.baidu.com/s/1VwzLTr3jWGFS7pffUJjUIw
+      code: e8rk
+      download_url_alt:
+      file_name: Mario Forever The New Year 2027 Fix1.7z
+      file_url:
+  - 初版:
+      ver_alt: Initial release
+      date: 2027-01-01
+      source_url: https://www.marioforever.net/thread-4027-1-1.html
+      source_url_alt:
+      download_url: https://pan.baidu.com/s/16jn6fCnNRjsX2PMJI9t1vQ
+      code: dbir
+      download_url_alt:
+      file_name: Mario Forever The New Year 2027.7z
+      file_url:
 - game: 'Mario Forever: Bowser And Dry Bowser At The Same Time'
   game_alt:
   tag:
@@ -34,7 +68,7 @@
   ver:
   ver_alt:
   date: 2026-12-25
-  source_url:
+  source_url: https://marioforever.space/topic/80/mario-forever-christmas-special-2026-merry-christmas-everyone
   source_url_alt:
   download_url: https://app.box.com/s/551tqbu2e8xx052w0kmkkbhh5ucxtloj
   code:
@@ -12237,6 +12271,16 @@
   video_zh:
   - WSW 解说: https://space.bilibili.com/11239472/channel/collectiondetail?sid=552287
   ver:
+  - v1.0 Fix 1:
+      ver_alt:
+      date: 2027-01-01
+      source_url: https://www.marioforever.net/thread-4026-1-1.html
+      source_url_alt:
+      download_url: https://pan.baidu.com/s/1BZ44BH63AvaoL-iFpmCOTw?pwd=MFWW
+      code: MFWW
+      download_url_alt: https://www.mediafire.com/file/exwt5sfs3zgdwf8/Mario_Forever_-_Winter_Warmth_%28Fix_1%29.zip/file
+      file_name: Mario Forever - Winter Warmth (Fix 1).zip
+      file_url:
   - v1.0:
       ver_alt:
       date: 2027-01-01
@@ -12290,6 +12334,16 @@
   video_zh:
   - WSW 直播回放: https://www.bilibili.com/video/BV14R4y1d76Z/
   ver:
+  - v2.0 Fix2:
+      ver_alt:
+      date: 2027-01-01
+      source_url: https://www.marioforever.net/thread-4024-1-1.html
+      source_url_alt:
+      download_url:
+      code:
+      download_url_alt:
+      file_name: Mario Forever Flashing Revolution v2.0 fix2.rar
+      file_url:
   - v2.0 Fix1:
       ver_alt:
       date: 2026-12-26
@@ -12305,7 +12359,7 @@
       date: 2026-12-26
       source_url: https://www.marioforever.net/thread-4024-1-1.html
       source_url_alt:
-      download_url:
+      download_url: https://www.mediafire.com/file/wgpyplruvdgtkrm/Mario_Forever_Flashing_Revolution_v2.0.zip/file
       code:
       download_url_alt:
       file_name: Mario Forever Flashing Revolution v2.0.rar
