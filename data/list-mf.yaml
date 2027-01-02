@@ -5702,7 +5702,7 @@
       source_url_alt:
       download_url: ~https://fuaisam.lanzouw.com/iJNVY23shb5c
       code:
-      download_url_alt:
+      download_url_alt: http://www.mediafire.com/file/quptj6vel1er5qm/MF-DECA2.zip/file
       file_name: MF-DECA2.zip
       file_url:
 - game: Mario Forever - Mixed World
@@ -13731,7 +13731,7 @@
   download_url_alt:
   file_name: Mario Forever Enchanted Memory.7z
   file_url:
-- game: Mario Forever Kanji Worlds - Kanto Demo
+- game: Mario Forever Kanji Worlds
   game_alt:
   alias:
   - 汉字世界
@@ -13747,7 +13747,7 @@
   wiki_zh_url:
   wiki_en_url:
   ver:
-  - SP1:
+  - Kanto Demo SP1:
       ver_alt:
       date: 2026-02-27
       source_url: https://www.youtube.com/watch?v=bYZO7Yy-Aqo
@@ -13757,7 +13757,7 @@
       download_url_alt:
       file_name: MARIO FOREVER KANJI WORLDS - KANTO DEMO SP1.rar
       file_url:
-  - Initial release:
+  - Kanto Demo:
       ver_alt:
       date: 2022-04-01
       source_url: https://www.youtube.com/watch?v=yesFhCNqkwk
@@ -13766,6 +13766,16 @@
       code:
       download_url_alt:
       file_name: MARIO FOREVER KANJI WORLDS - KANTO DEMO.rar
+      file_url:
+  - Kanji Levels:
+      ver_alt:
+      date: 2020-08-08
+      source_url: https://www.youtube.com/watch?v=yesFhCNqkwk
+      source_url_alt:
+      download_url: https://www.dropbox.com/s/vcfxfhm8qivon8a/MARIO%20FOREVER%20KANJI%20LEVELS.rar?dl=0
+      code:
+      download_url_alt:
+      file_name: MARIO FOREVER KANJI LEVELS.rar
       file_url:
 - game: Mario Forever - Story Of Inspirations
   game_alt:
@@ -15298,10 +15308,46 @@
       download_url_alt:
       file_name: MFTLW.zip
       file_url:
-  - Lost World 3:
+  - Lost World Allse:
+      ver_alt:
+      date: 2020-05-17
+      engine: rainbow-engine-mod
+      software: mmf
+      source_url:
+      source_url_alt:
+      download_url: https://www.mediafire.com/file/mjeh48y69kezy3j/Lost_world_Allse.exe/file
+      code:
+      download_url_alt:
+      file_name: Lost world_Allse.exe
+      file_url:
+  - Lost World 5:
+      ver_alt:
+      date: 2020-04-30
+      engine: rainbow-engine-mod
+      software: mmf
+      source_url:
+      source_url_alt:
+      download_url: https://www.mediafire.com/file/b0qu0sev9wrsbmh/Lost_world_5_.exe
+      code:
+      download_url_alt:
+      file_name: Lost world_5_.exe
+      file_url:
+  - Lost World 4:
+      ver_alt:
+      date: 2018-07-27
+      engine: rainbow-engine-mod
+      software: mmf
+      source_url:
+      source_url_alt:
+      download_url: https://www.mediafire.com/file/8blcfolx8auu9ay/Lost_world_4.exe/file
+      code:
+      download_url_alt:
+      file_name: Lost world_4.exe
+      file_url:
+  - Lost World 3 Final:
       ver_alt:
       date: 2018-07-30
-      engine: rainbow-engine
+      engine: rainbow-engine-mod
       software: mmf
       source_url:
       source_url_alt:
@@ -15310,10 +15356,22 @@
       download_url_alt:
       file_name: Lost world_3_final.exe
       file_url:
+  - Lost World 2 Update:
+      ver_alt:
+      date: 2019-05-18
+      engine: rainbow-engine-mod
+      software: mmf
+      source_url:
+      source_url_alt:
+      download_url: https://www.mediafire.com/file/nf6rga0prs0fe0w/Lost_world_2-upd.exe/file
+      code:
+      download_url_alt:
+      file_name: Lost world_2-upd.exe
+      file_url:
   - Lost World 2:
       ver_alt:
       date: 2018-04-17
-      engine: rainbow-engine
+      engine: rainbow-engine-mod
       software: mmf
       source_url:
       source_url_alt:
@@ -15325,7 +15383,7 @@
   - Lost World 1:
       ver_alt:
       date: 2018-04-16
-      engine: rainbow-engine
+      engine: rainbow-engine-mod
       software: mmf
       source_url:
       source_url_alt:
@@ -17311,7 +17369,7 @@
       date: 2020-10-02
       source_url: https://www.marioforever.net/thread-638-1-1.html
       source_url_alt:
-      download_url:
+      download_url: http://www.mediafire.com/file/s5kt4coqt367r0j/MarioForeverAdventureIslandFix5.exe/file
       code:
       download_url_alt:
       file_name: MarioForeverAdventureIslandFix5.exe
@@ -18158,6 +18216,24 @@
   download_url_alt:
   file_name: Mario Forever Mario VS Reimilia Scarlet.exe
   file_url:
+- game: Mario Forever - The Lost Levels
+  game_alt:
+  author: Jeansowaty
+  author_alt:
+  type: international
+  engine: dunami-mario-forever-engine
+  wiki_zh_url:
+  wiki_en_url:
+  ver:
+  ver_alt:
+  date: 2020-06-10
+  source_url:
+  source_url_alt:
+  download_url: https://drive.google.com/file/d/1QXG6bguMNpUcGRI500Hgh-GK_vm61k_I/view?usp=sharing
+  code:
+  download_url_alt:
+  file_name: MarioForever - The Lost Levels V0.exe
+  file_url:
 - game: World11++
   game_alt:
   author: 克洛伊Prime
@@ -18466,6 +18542,26 @@
       download_url_alt:
       file_name: Mario Forever Eas Village.rar
       file_url:
+- game: Mario Forever World PS Remade
+  game_alt:
+  tag:
+  - Alt Numbering
+  author: Goombarax
+  author_alt:
+  type: international
+  engine: rainbow-engine-mod
+  wiki_zh_url:
+  wiki_en_url:
+  ver:
+  ver_alt:
+  date: 2020-03-08
+  source_url:
+  source_url_alt:
+  download_url: https://www.mediafire.com/file/cxcbs6fil51pm2d/Mario_Forever_-_World_PS.exe/file
+  code:
+  download_url_alt:
+  file_name: Mario Forever - World PS.exe
+  file_url:
 - game: Super Mario Milky Way Wishes
   game_alt:
   alias:
@@ -19287,7 +19383,7 @@
   source_url_alt:
   download_url: https://wwyd.lanzout.com/idpF70wb3csh
   code:
-  download_url_alt:
+  download_url_alt: http://www.mediafire.com/file/sgwjlq87dk0mudx/Mario_Forever_Save_Zqh.rar/file
   file_name: Mario Forever Save Zqh.rar
   file_url:
 - game: Mario Forever World FV
@@ -19659,6 +19755,24 @@
       download_url_alt:
       file_name: Furrets Lootbox Mushroom.rar
       file_url:
+- game: Mario Forever Just Worlds Series
+  game_alt:
+  author: Togglerule
+  author_alt:
+  type: international
+  engine: rainbow-engine-mod
+  wiki_zh_url:
+  wiki_en_url:
+  ver: v0.3 W1
+  ver_alt:
+  date: 2019-07-27
+  source_url:
+  source_url_alt:
+  download_url: https://www.mediafire.com/file/qkufudweriqwlbs/Mario_Forever_JWS_v0.3_W1.rar/file
+  code:
+  download_url_alt:
+  file_name: Mario Forever JWS v0.3 W1.rar
+  file_url:
 - game: DEADLY LEVEL 2 DELUXE
   game_alt:
   tag:
@@ -19936,7 +20050,7 @@
       source_url_alt:
       download_url: https://pan.baidu.com/s/1VKBeeKq7qn3mafk-KCO9ww
       code: TNBA
-      download_url_alt:
+      download_url_alt: ~https://www.mediafire.com/download/53625yky5c5btz1
       file_name: 【DEMO】Mario Forever-The Normal Big Adventure(Ver.0.3.9.3).rar
       file_url:
   - v0.3.9.1:
@@ -20510,6 +20624,26 @@
       download_url_alt:
       file_name: Mario Forever Magic Dreams 2.0.exe
       file_url:
+- game: Boss Battle - Round 3
+  game_alt:
+  tag:
+  - Single Level
+  author: HVMetal
+  author_alt:
+  type: international
+  engine: rainbow-engine-mod
+  wiki_zh_url:
+  wiki_en_url:
+  ver:
+  ver_alt:
+  date: 2018-09-22
+  source_url:
+  source_url_alt:
+  download_url: https://www.mediafire.com/file/grzmqsc11pz6676/Boss+Battle+-+Round+3.zip
+  code:
+  download_url_alt:
+  file_name: Boss Battle - Round 3.zip
+  file_url:
 - game: Mario Forever World MFP
   game_alt:
   author: mfparadise
@@ -20737,6 +20871,24 @@
   code:
   download_url_alt:
   file_name: Infernal Stronghold - Boss Battle.zip
+  file_url:
+- game: Hardcore 3-1
+  game_alt:
+  author: Player guy
+  author_alt:
+  type: international
+  engine: mfeditor-based
+  wiki_zh_url:
+  wiki_en_url:
+  ver:
+  ver_alt:
+  date: 2018-08-27
+  source_url:
+  source_url_alt:
+  download_url: http://www.mediafire.com/file/mdk1afq4hxjb1z9/Hardcore3-1.exe/file
+  code:
+  download_url_alt:
+  file_name: Hardcore3-1.exe
   file_url:
 - game: Mario Forever Classic REMAKE
   game_alt:
@@ -21005,7 +21157,7 @@
       source_url_alt:
       download_url: https://pan.baidu.com/s/1IyYLvYmDjpLhfM9zJTBAZA
       code:
-      download_url_alt:
+      download_url_alt: https://www.mediafire.com/file/cont4w8cc08oa3g/MF-XFX's_world_v3.0.zip/
       file_name: xfx world.7z
       file_url:
   - v2.0:
@@ -21076,6 +21228,24 @@
   download_url_alt:
   file_name: Mario Forever 3 Alpha.exe
   file_url:
+- game: Mario Forever World A
+  game_alt:
+  author: Player guy
+  author_alt:
+  type: international
+  engine: mfeditor-based
+  wiki_zh_url:
+  wiki_en_url:
+  ver:
+  ver_alt:
+  date: 2018-07-07
+  source_url:
+  source_url_alt:
+  download_url: http://www.mediafire.com/file/vur170z2l08he8f/Mario+Forever+World+A.exe
+  code:
+  download_url_alt:
+  file_name: Mario Forever World A.exe
+  file_url:
 - game: Mario Forever Castle Of Doom 4
   game_alt:
   tag:
@@ -21139,6 +21309,24 @@
   code:
   download_url_alt:
   file_name: Mario forever Hardcore Tank 3.exe
+  file_url:
+- game: Mario Forever Alternate Edition
+  game_alt:
+  author: Useful
+  author_alt:
+  type: international
+  engine: rainbow-engine-mod
+  wiki_zh_url:
+  wiki_en_url:
+  ver: v0.3 Beta
+  ver_alt:
+  date: 2018-06-05
+  source_url:
+  source_url_alt:
+  download_url: http://www.mediafire.com/file/di4bt3bdt6qmiyu/Mario%20Forever%20Alternate%20Edition.rar
+  code:
+  download_url_alt:
+  file_name: Mario Forever Alternate Edition.rar
   file_url:
 - game: 'Submit a Level Project: Round 2 - Results'
   game_alt:
@@ -22026,7 +22214,7 @@
   source_url_alt:
   download_url: ~https://pan.lanzouj.com/i2d7tub
   code:
-  download_url_alt:
+  download_url_alt: https://www.mediafire.com/file/82ijhgudmg89u53/Mario%20Forever%20Dream%20Escape(updated).rar
   file_name: Mario Forever Dream Escape压缩音乐版.rar
   file_url:
 - game: Speedy Timer
