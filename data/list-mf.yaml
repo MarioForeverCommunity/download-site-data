@@ -13,6 +13,16 @@
   wiki_zh_url:
   wiki_en_url:
   ver:
+  - v2:
+      ver_alt:
+      date: 2027-01-02
+      source_url: https://www.marioforever.net/thread-4031-1-1.html
+      source_url_alt:
+      download_url: https://wwazi.lanzoue.com/i7mM14lg271c
+      code: MFNS
+      download_url_alt:
+      file_name: Mario Forever Ninji Speedrun v2.7z
+      file_url:
   - v1:
       ver_alt:
       date: 2027-01-01
@@ -15736,7 +15746,7 @@
       source_url_alt:
       download_url: https://pan.baidu.com/s/1-blThHrYsA9PcWqlU6znJA
       code: AnUE
-      download_url_alt: http://www.mediafire.com/folder/avrjbao6eqaru/MF：AUE
+      download_url_alt: https://www.mediafire.com/folder/avrjbao6eqaru/MF%EF%BC%9AAUE
       file_name: MF：AUE V0.4.5.zip
       file_url:
   - v0.4.4:
